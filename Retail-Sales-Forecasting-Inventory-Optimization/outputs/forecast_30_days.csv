@@ -1,0 +1,1081 @@
+date,store_id,store_name,item_id,product_name,category,brand,forecast_qty_sold,forecast_method
+2025-01-01,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,50.28,Random Forest + seasonal naive blend
+2025-01-02,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,47.35,Random Forest + seasonal naive blend
+2025-01-03,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,47.04,Random Forest + seasonal naive blend
+2025-01-04,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,59.07,Random Forest + seasonal naive blend
+2025-01-05,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,55.61,Random Forest + seasonal naive blend
+2025-01-06,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,50.27,Random Forest + seasonal naive blend
+2025-01-07,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,45.43,Random Forest + seasonal naive blend
+2025-01-08,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,51.53,Random Forest + seasonal naive blend
+2025-01-09,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,47.67,Random Forest + seasonal naive blend
+2025-01-10,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,47.78,Random Forest + seasonal naive blend
+2025-01-11,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,61.16,Random Forest + seasonal naive blend
+2025-01-12,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,56.93,Random Forest + seasonal naive blend
+2025-01-13,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,50.96,Random Forest + seasonal naive blend
+2025-01-14,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,47.25,Random Forest + seasonal naive blend
+2025-01-15,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,51.62,Random Forest + seasonal naive blend
+2025-01-16,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,48.01,Random Forest + seasonal naive blend
+2025-01-17,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,48.4,Random Forest + seasonal naive blend
+2025-01-18,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,62.29,Random Forest + seasonal naive blend
+2025-01-19,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,58.26,Random Forest + seasonal naive blend
+2025-01-20,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,50.26,Random Forest + seasonal naive blend
+2025-01-21,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,46.5,Random Forest + seasonal naive blend
+2025-01-22,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,50.93,Random Forest + seasonal naive blend
+2025-01-23,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,47.19,Random Forest + seasonal naive blend
+2025-01-24,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,47.74,Random Forest + seasonal naive blend
+2025-01-25,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,61.81,Random Forest + seasonal naive blend
+2025-01-26,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,56.1,Random Forest + seasonal naive blend
+2025-01-27,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,51.24,Random Forest + seasonal naive blend
+2025-01-28,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,46.91,Random Forest + seasonal naive blend
+2025-01-29,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,51.76,Random Forest + seasonal naive blend
+2025-01-30,S001,Mumbai Central,P001,Basmati Rice 5kg,Grocery,DailyMart,47.98,Random Forest + seasonal naive blend
+2025-01-01,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,64.22,Random Forest + seasonal naive blend
+2025-01-02,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,59.84,Random Forest + seasonal naive blend
+2025-01-03,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,62.04,Random Forest + seasonal naive blend
+2025-01-04,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,79.37,Random Forest + seasonal naive blend
+2025-01-05,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,82.24,Random Forest + seasonal naive blend
+2025-01-06,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,62.65,Random Forest + seasonal naive blend
+2025-01-07,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,62.89,Random Forest + seasonal naive blend
+2025-01-08,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,64.5,Random Forest + seasonal naive blend
+2025-01-09,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,60.47,Random Forest + seasonal naive blend
+2025-01-10,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,61.66,Random Forest + seasonal naive blend
+2025-01-11,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,80.38,Random Forest + seasonal naive blend
+2025-01-12,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,82.67,Random Forest + seasonal naive blend
+2025-01-13,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,62.51,Random Forest + seasonal naive blend
+2025-01-14,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,63.34,Random Forest + seasonal naive blend
+2025-01-15,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,64.83,Random Forest + seasonal naive blend
+2025-01-16,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,60.91,Random Forest + seasonal naive blend
+2025-01-17,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,63.6,Random Forest + seasonal naive blend
+2025-01-18,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,80.57,Random Forest + seasonal naive blend
+2025-01-19,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,83.18,Random Forest + seasonal naive blend
+2025-01-20,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,60.53,Random Forest + seasonal naive blend
+2025-01-21,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,62.28,Random Forest + seasonal naive blend
+2025-01-22,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,64.15,Random Forest + seasonal naive blend
+2025-01-23,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,59.09,Random Forest + seasonal naive blend
+2025-01-24,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,62.47,Random Forest + seasonal naive blend
+2025-01-25,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,80.87,Random Forest + seasonal naive blend
+2025-01-26,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,82.99,Random Forest + seasonal naive blend
+2025-01-27,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,61.43,Random Forest + seasonal naive blend
+2025-01-28,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,62.39,Random Forest + seasonal naive blend
+2025-01-29,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,64.11,Random Forest + seasonal naive blend
+2025-01-30,S001,Mumbai Central,P002,Sunflower Oil 1L,Grocery,KitchenPlus,59.91,Random Forest + seasonal naive blend
+2025-01-01,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.18,Random Forest + seasonal naive blend
+2025-01-02,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,51.56,Random Forest + seasonal naive blend
+2025-01-03,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,49.82,Random Forest + seasonal naive blend
+2025-01-04,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,58.26,Random Forest + seasonal naive blend
+2025-01-05,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,56.86,Random Forest + seasonal naive blend
+2025-01-06,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,49.67,Random Forest + seasonal naive blend
+2025-01-07,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.56,Random Forest + seasonal naive blend
+2025-01-08,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.79,Random Forest + seasonal naive blend
+2025-01-09,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,51.59,Random Forest + seasonal naive blend
+2025-01-10,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.14,Random Forest + seasonal naive blend
+2025-01-11,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,58.74,Random Forest + seasonal naive blend
+2025-01-12,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,58.76,Random Forest + seasonal naive blend
+2025-01-13,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,49.78,Random Forest + seasonal naive blend
+2025-01-14,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.43,Random Forest + seasonal naive blend
+2025-01-15,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.69,Random Forest + seasonal naive blend
+2025-01-16,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,51.63,Random Forest + seasonal naive blend
+2025-01-17,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.13,Random Forest + seasonal naive blend
+2025-01-18,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,58.18,Random Forest + seasonal naive blend
+2025-01-19,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,59.0,Random Forest + seasonal naive blend
+2025-01-20,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,49.93,Random Forest + seasonal naive blend
+2025-01-21,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.72,Random Forest + seasonal naive blend
+2025-01-22,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.68,Random Forest + seasonal naive blend
+2025-01-23,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,51.73,Random Forest + seasonal naive blend
+2025-01-24,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.19,Random Forest + seasonal naive blend
+2025-01-25,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,57.67,Random Forest + seasonal naive blend
+2025-01-26,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,58.53,Random Forest + seasonal naive blend
+2025-01-27,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,49.94,Random Forest + seasonal naive blend
+2025-01-28,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.41,Random Forest + seasonal naive blend
+2025-01-29,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.54,Random Forest + seasonal naive blend
+2025-01-30,S001,Mumbai Central,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,51.28,Random Forest + seasonal naive blend
+2025-01-01,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,145.88,Random Forest + seasonal naive blend
+2025-01-02,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,145.0,Random Forest + seasonal naive blend
+2025-01-03,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,145.16,Random Forest + seasonal naive blend
+2025-01-04,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,197.31,Random Forest + seasonal naive blend
+2025-01-05,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,201.44,Random Forest + seasonal naive blend
+2025-01-06,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,145.72,Random Forest + seasonal naive blend
+2025-01-07,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,146.72,Random Forest + seasonal naive blend
+2025-01-08,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,146.09,Random Forest + seasonal naive blend
+2025-01-09,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,146.26,Random Forest + seasonal naive blend
+2025-01-10,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,143.34,Random Forest + seasonal naive blend
+2025-01-11,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,199.96,Random Forest + seasonal naive blend
+2025-01-12,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,199.39,Random Forest + seasonal naive blend
+2025-01-13,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,143.95,Random Forest + seasonal naive blend
+2025-01-14,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,143.94,Random Forest + seasonal naive blend
+2025-01-15,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,144.37,Random Forest + seasonal naive blend
+2025-01-16,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,144.54,Random Forest + seasonal naive blend
+2025-01-17,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,143.83,Random Forest + seasonal naive blend
+2025-01-18,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,199.96,Random Forest + seasonal naive blend
+2025-01-19,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,200.77,Random Forest + seasonal naive blend
+2025-01-20,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,144.57,Random Forest + seasonal naive blend
+2025-01-21,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,145.01,Random Forest + seasonal naive blend
+2025-01-22,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,145.12,Random Forest + seasonal naive blend
+2025-01-23,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,145.96,Random Forest + seasonal naive blend
+2025-01-24,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,142.76,Random Forest + seasonal naive blend
+2025-01-25,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,200.28,Random Forest + seasonal naive blend
+2025-01-26,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,200.66,Random Forest + seasonal naive blend
+2025-01-27,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,145.96,Random Forest + seasonal naive blend
+2025-01-28,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,144.82,Random Forest + seasonal naive blend
+2025-01-29,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,143.36,Random Forest + seasonal naive blend
+2025-01-30,S001,Mumbai Central,P004,Milk 1L,Dairy,FreshFarm,143.53,Random Forest + seasonal naive blend
+2025-01-01,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,90.41,Random Forest + seasonal naive blend
+2025-01-02,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,92.92,Random Forest + seasonal naive blend
+2025-01-03,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,96.13,Random Forest + seasonal naive blend
+2025-01-04,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,117.98,Random Forest + seasonal naive blend
+2025-01-05,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,115.71,Random Forest + seasonal naive blend
+2025-01-06,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,92.46,Random Forest + seasonal naive blend
+2025-01-07,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,104.16,Random Forest + seasonal naive blend
+2025-01-08,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,93.04,Random Forest + seasonal naive blend
+2025-01-09,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,96.84,Random Forest + seasonal naive blend
+2025-01-10,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,96.51,Random Forest + seasonal naive blend
+2025-01-11,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,122.32,Random Forest + seasonal naive blend
+2025-01-12,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,121.58,Random Forest + seasonal naive blend
+2025-01-13,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,95.75,Random Forest + seasonal naive blend
+2025-01-14,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,103.9,Random Forest + seasonal naive blend
+2025-01-15,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,95.69,Random Forest + seasonal naive blend
+2025-01-16,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,97.93,Random Forest + seasonal naive blend
+2025-01-17,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,100.35,Random Forest + seasonal naive blend
+2025-01-18,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,121.03,Random Forest + seasonal naive blend
+2025-01-19,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,119.78,Random Forest + seasonal naive blend
+2025-01-20,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,98.23,Random Forest + seasonal naive blend
+2025-01-21,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,108.81,Random Forest + seasonal naive blend
+2025-01-22,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,95.6,Random Forest + seasonal naive blend
+2025-01-23,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,97.97,Random Forest + seasonal naive blend
+2025-01-24,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,98.22,Random Forest + seasonal naive blend
+2025-01-25,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,122.99,Random Forest + seasonal naive blend
+2025-01-26,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,121.58,Random Forest + seasonal naive blend
+2025-01-27,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,97.46,Random Forest + seasonal naive blend
+2025-01-28,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,108.19,Random Forest + seasonal naive blend
+2025-01-29,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,95.17,Random Forest + seasonal naive blend
+2025-01-30,S001,Mumbai Central,P005,Curd 500g,Dairy,FreshFarm,97.64,Random Forest + seasonal naive blend
+2025-01-01,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,13.71,Random Forest + seasonal naive blend
+2025-01-02,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,14.12,Random Forest + seasonal naive blend
+2025-01-03,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,13.64,Random Forest + seasonal naive blend
+2025-01-04,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,17.02,Random Forest + seasonal naive blend
+2025-01-05,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,16.65,Random Forest + seasonal naive blend
+2025-01-06,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,14.2,Random Forest + seasonal naive blend
+2025-01-07,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,14.18,Random Forest + seasonal naive blend
+2025-01-08,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,13.67,Random Forest + seasonal naive blend
+2025-01-09,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,14.03,Random Forest + seasonal naive blend
+2025-01-10,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,13.53,Random Forest + seasonal naive blend
+2025-01-11,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,16.65,Random Forest + seasonal naive blend
+2025-01-12,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,16.47,Random Forest + seasonal naive blend
+2025-01-13,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,14.39,Random Forest + seasonal naive blend
+2025-01-14,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,14.14,Random Forest + seasonal naive blend
+2025-01-15,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,13.49,Random Forest + seasonal naive blend
+2025-01-16,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,13.79,Random Forest + seasonal naive blend
+2025-01-17,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,13.28,Random Forest + seasonal naive blend
+2025-01-18,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,16.49,Random Forest + seasonal naive blend
+2025-01-19,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,16.47,Random Forest + seasonal naive blend
+2025-01-20,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,14.06,Random Forest + seasonal naive blend
+2025-01-21,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,14.09,Random Forest + seasonal naive blend
+2025-01-22,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,13.4,Random Forest + seasonal naive blend
+2025-01-23,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,13.68,Random Forest + seasonal naive blend
+2025-01-24,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,13.21,Random Forest + seasonal naive blend
+2025-01-25,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,16.66,Random Forest + seasonal naive blend
+2025-01-26,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,16.5,Random Forest + seasonal naive blend
+2025-01-27,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,13.94,Random Forest + seasonal naive blend
+2025-01-28,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,13.9,Random Forest + seasonal naive blend
+2025-01-29,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,13.32,Random Forest + seasonal naive blend
+2025-01-30,S001,Mumbai Central,P006,Shampoo 650ml,Personal Care,GlowCare,13.62,Random Forest + seasonal naive blend
+2025-01-01,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,25.15,Random Forest + seasonal naive blend
+2025-01-02,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,23.83,Random Forest + seasonal naive blend
+2025-01-03,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,22.98,Random Forest + seasonal naive blend
+2025-01-04,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,29.35,Random Forest + seasonal naive blend
+2025-01-05,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,29.5,Random Forest + seasonal naive blend
+2025-01-06,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,25.06,Random Forest + seasonal naive blend
+2025-01-07,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,23.38,Random Forest + seasonal naive blend
+2025-01-08,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,23.81,Random Forest + seasonal naive blend
+2025-01-09,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,23.08,Random Forest + seasonal naive blend
+2025-01-10,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,22.33,Random Forest + seasonal naive blend
+2025-01-11,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,29.8,Random Forest + seasonal naive blend
+2025-01-12,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,29.26,Random Forest + seasonal naive blend
+2025-01-13,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,24.16,Random Forest + seasonal naive blend
+2025-01-14,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,23.3,Random Forest + seasonal naive blend
+2025-01-15,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,23.63,Random Forest + seasonal naive blend
+2025-01-16,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,22.8,Random Forest + seasonal naive blend
+2025-01-17,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,21.95,Random Forest + seasonal naive blend
+2025-01-18,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,29.23,Random Forest + seasonal naive blend
+2025-01-19,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,29.13,Random Forest + seasonal naive blend
+2025-01-20,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,24.22,Random Forest + seasonal naive blend
+2025-01-21,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,23.26,Random Forest + seasonal naive blend
+2025-01-22,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,23.71,Random Forest + seasonal naive blend
+2025-01-23,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,23.0,Random Forest + seasonal naive blend
+2025-01-24,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,22.06,Random Forest + seasonal naive blend
+2025-01-25,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,29.94,Random Forest + seasonal naive blend
+2025-01-26,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,29.08,Random Forest + seasonal naive blend
+2025-01-27,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,24.5,Random Forest + seasonal naive blend
+2025-01-28,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,23.35,Random Forest + seasonal naive blend
+2025-01-29,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,23.47,Random Forest + seasonal naive blend
+2025-01-30,S001,Mumbai Central,P007,Toothpaste 200g,Personal Care,SmilePro,22.77,Random Forest + seasonal naive blend
+2025-01-01,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.06,Random Forest + seasonal naive blend
+2025-01-02,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.16,Random Forest + seasonal naive blend
+2025-01-03,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.27,Random Forest + seasonal naive blend
+2025-01-04,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,22.79,Random Forest + seasonal naive blend
+2025-01-05,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,22.27,Random Forest + seasonal naive blend
+2025-01-06,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.93,Random Forest + seasonal naive blend
+2025-01-07,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.06,Random Forest + seasonal naive blend
+2025-01-08,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.07,Random Forest + seasonal naive blend
+2025-01-09,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.16,Random Forest + seasonal naive blend
+2025-01-10,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.26,Random Forest + seasonal naive blend
+2025-01-11,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,23.12,Random Forest + seasonal naive blend
+2025-01-12,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,22.92,Random Forest + seasonal naive blend
+2025-01-13,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.59,Random Forest + seasonal naive blend
+2025-01-14,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.97,Random Forest + seasonal naive blend
+2025-01-15,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.1,Random Forest + seasonal naive blend
+2025-01-16,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.3,Random Forest + seasonal naive blend
+2025-01-17,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.39,Random Forest + seasonal naive blend
+2025-01-18,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,23.31,Random Forest + seasonal naive blend
+2025-01-19,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,23.15,Random Forest + seasonal naive blend
+2025-01-20,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.67,Random Forest + seasonal naive blend
+2025-01-21,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.99,Random Forest + seasonal naive blend
+2025-01-22,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.07,Random Forest + seasonal naive blend
+2025-01-23,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.22,Random Forest + seasonal naive blend
+2025-01-24,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.13,Random Forest + seasonal naive blend
+2025-01-25,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,22.46,Random Forest + seasonal naive blend
+2025-01-26,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,22.3,Random Forest + seasonal naive blend
+2025-01-27,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.47,Random Forest + seasonal naive blend
+2025-01-28,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.82,Random Forest + seasonal naive blend
+2025-01-29,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.12,Random Forest + seasonal naive blend
+2025-01-30,S001,Mumbai Central,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.27,Random Forest + seasonal naive blend
+2025-01-01,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.82,Random Forest + seasonal naive blend
+2025-01-02,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,37.32,Random Forest + seasonal naive blend
+2025-01-03,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,36.93,Random Forest + seasonal naive blend
+2025-01-04,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,50.55,Random Forest + seasonal naive blend
+2025-01-05,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,50.97,Random Forest + seasonal naive blend
+2025-01-06,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,39.08,Random Forest + seasonal naive blend
+2025-01-07,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,37.56,Random Forest + seasonal naive blend
+2025-01-08,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.32,Random Forest + seasonal naive blend
+2025-01-09,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,36.95,Random Forest + seasonal naive blend
+2025-01-10,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,37.19,Random Forest + seasonal naive blend
+2025-01-11,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,51.42,Random Forest + seasonal naive blend
+2025-01-12,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,51.24,Random Forest + seasonal naive blend
+2025-01-13,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,40.02,Random Forest + seasonal naive blend
+2025-01-14,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.7,Random Forest + seasonal naive blend
+2025-01-15,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,39.19,Random Forest + seasonal naive blend
+2025-01-16,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,37.96,Random Forest + seasonal naive blend
+2025-01-17,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,37.91,Random Forest + seasonal naive blend
+2025-01-18,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,49.68,Random Forest + seasonal naive blend
+2025-01-19,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,49.78,Random Forest + seasonal naive blend
+2025-01-20,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,40.2,Random Forest + seasonal naive blend
+2025-01-21,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.7,Random Forest + seasonal naive blend
+2025-01-22,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,39.2,Random Forest + seasonal naive blend
+2025-01-23,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.02,Random Forest + seasonal naive blend
+2025-01-24,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.04,Random Forest + seasonal naive blend
+2025-01-25,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,49.97,Random Forest + seasonal naive blend
+2025-01-26,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,49.74,Random Forest + seasonal naive blend
+2025-01-27,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,40.11,Random Forest + seasonal naive blend
+2025-01-28,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.52,Random Forest + seasonal naive blend
+2025-01-29,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,39.28,Random Forest + seasonal naive blend
+2025-01-30,S001,Mumbai Central,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.02,Random Forest + seasonal naive blend
+2025-01-01,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,80.03,Random Forest + seasonal naive blend
+2025-01-02,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,75.3,Random Forest + seasonal naive blend
+2025-01-03,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,73.66,Random Forest + seasonal naive blend
+2025-01-04,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,103.56,Random Forest + seasonal naive blend
+2025-01-05,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,88.27,Random Forest + seasonal naive blend
+2025-01-06,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,71.89,Random Forest + seasonal naive blend
+2025-01-07,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,73.02,Random Forest + seasonal naive blend
+2025-01-08,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,77.5,Random Forest + seasonal naive blend
+2025-01-09,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,70.6,Random Forest + seasonal naive blend
+2025-01-10,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,67.79,Random Forest + seasonal naive blend
+2025-01-11,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,97.68,Random Forest + seasonal naive blend
+2025-01-12,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,88.48,Random Forest + seasonal naive blend
+2025-01-13,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,70.96,Random Forest + seasonal naive blend
+2025-01-14,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,68.48,Random Forest + seasonal naive blend
+2025-01-15,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,74.53,Random Forest + seasonal naive blend
+2025-01-16,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,67.89,Random Forest + seasonal naive blend
+2025-01-17,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,65.21,Random Forest + seasonal naive blend
+2025-01-18,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,95.95,Random Forest + seasonal naive blend
+2025-01-19,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,87.09,Random Forest + seasonal naive blend
+2025-01-20,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,68.21,Random Forest + seasonal naive blend
+2025-01-21,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,67.42,Random Forest + seasonal naive blend
+2025-01-22,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,72.18,Random Forest + seasonal naive blend
+2025-01-23,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,66.08,Random Forest + seasonal naive blend
+2025-01-24,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,62.86,Random Forest + seasonal naive blend
+2025-01-25,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,92.86,Random Forest + seasonal naive blend
+2025-01-26,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,82.55,Random Forest + seasonal naive blend
+2025-01-27,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,66.92,Random Forest + seasonal naive blend
+2025-01-28,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,65.36,Random Forest + seasonal naive blend
+2025-01-29,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,71.64,Random Forest + seasonal naive blend
+2025-01-30,S001,Mumbai Central,P010,Potato Chips 150g,Snacks,Crunchy,66.07,Random Forest + seasonal naive blend
+2025-01-01,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,21.79,Random Forest + seasonal naive blend
+2025-01-02,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,21.21,Random Forest + seasonal naive blend
+2025-01-03,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,21.4,Random Forest + seasonal naive blend
+2025-01-04,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,25.33,Random Forest + seasonal naive blend
+2025-01-05,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,26.92,Random Forest + seasonal naive blend
+2025-01-06,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.79,Random Forest + seasonal naive blend
+2025-01-07,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.88,Random Forest + seasonal naive blend
+2025-01-08,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,23.29,Random Forest + seasonal naive blend
+2025-01-09,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.64,Random Forest + seasonal naive blend
+2025-01-10,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.97,Random Forest + seasonal naive blend
+2025-01-11,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,25.94,Random Forest + seasonal naive blend
+2025-01-12,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,27.7,Random Forest + seasonal naive blend
+2025-01-13,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.74,Random Forest + seasonal naive blend
+2025-01-14,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.87,Random Forest + seasonal naive blend
+2025-01-15,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,23.29,Random Forest + seasonal naive blend
+2025-01-16,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.69,Random Forest + seasonal naive blend
+2025-01-17,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.99,Random Forest + seasonal naive blend
+2025-01-18,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,26.66,Random Forest + seasonal naive blend
+2025-01-19,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,28.12,Random Forest + seasonal naive blend
+2025-01-20,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.81,Random Forest + seasonal naive blend
+2025-01-21,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.87,Random Forest + seasonal naive blend
+2025-01-22,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,23.2,Random Forest + seasonal naive blend
+2025-01-23,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.6,Random Forest + seasonal naive blend
+2025-01-24,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.9,Random Forest + seasonal naive blend
+2025-01-25,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,26.81,Random Forest + seasonal naive blend
+2025-01-26,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,28.41,Random Forest + seasonal naive blend
+2025-01-27,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.82,Random Forest + seasonal naive blend
+2025-01-28,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.88,Random Forest + seasonal naive blend
+2025-01-29,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,23.33,Random Forest + seasonal naive blend
+2025-01-30,S001,Mumbai Central,P011,Instant Coffee 200g,Beverages,CafePeak,22.73,Random Forest + seasonal naive blend
+2025-01-01,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.74,Random Forest + seasonal naive blend
+2025-01-02,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,14.24,Random Forest + seasonal naive blend
+2025-01-03,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,15.21,Random Forest + seasonal naive blend
+2025-01-04,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,18.48,Random Forest + seasonal naive blend
+2025-01-05,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,18.59,Random Forest + seasonal naive blend
+2025-01-06,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,14.28,Random Forest + seasonal naive blend
+2025-01-07,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.74,Random Forest + seasonal naive blend
+2025-01-08,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.32,Random Forest + seasonal naive blend
+2025-01-09,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.94,Random Forest + seasonal naive blend
+2025-01-10,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,14.99,Random Forest + seasonal naive blend
+2025-01-11,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,17.41,Random Forest + seasonal naive blend
+2025-01-12,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,17.72,Random Forest + seasonal naive blend
+2025-01-13,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,14.15,Random Forest + seasonal naive blend
+2025-01-14,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.55,Random Forest + seasonal naive blend
+2025-01-15,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.57,Random Forest + seasonal naive blend
+2025-01-16,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,14.06,Random Forest + seasonal naive blend
+2025-01-17,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,15.07,Random Forest + seasonal naive blend
+2025-01-18,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,17.17,Random Forest + seasonal naive blend
+2025-01-19,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,17.56,Random Forest + seasonal naive blend
+2025-01-20,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.83,Random Forest + seasonal naive blend
+2025-01-21,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.35,Random Forest + seasonal naive blend
+2025-01-22,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.18,Random Forest + seasonal naive blend
+2025-01-23,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.63,Random Forest + seasonal naive blend
+2025-01-24,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,14.66,Random Forest + seasonal naive blend
+2025-01-25,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,17.23,Random Forest + seasonal naive blend
+2025-01-26,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,17.63,Random Forest + seasonal naive blend
+2025-01-27,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.71,Random Forest + seasonal naive blend
+2025-01-28,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.21,Random Forest + seasonal naive blend
+2025-01-29,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.03,Random Forest + seasonal naive blend
+2025-01-30,S001,Mumbai Central,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.43,Random Forest + seasonal naive blend
+2025-01-01,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,43.82,Random Forest + seasonal naive blend
+2025-01-02,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,45.0,Random Forest + seasonal naive blend
+2025-01-03,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,45.79,Random Forest + seasonal naive blend
+2025-01-04,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,59.09,Random Forest + seasonal naive blend
+2025-01-05,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,56.73,Random Forest + seasonal naive blend
+2025-01-06,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,43.29,Random Forest + seasonal naive blend
+2025-01-07,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,42.35,Random Forest + seasonal naive blend
+2025-01-08,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,43.36,Random Forest + seasonal naive blend
+2025-01-09,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,45.14,Random Forest + seasonal naive blend
+2025-01-10,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,46.14,Random Forest + seasonal naive blend
+2025-01-11,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,60.14,Random Forest + seasonal naive blend
+2025-01-12,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,56.88,Random Forest + seasonal naive blend
+2025-01-13,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,43.67,Random Forest + seasonal naive blend
+2025-01-14,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,42.53,Random Forest + seasonal naive blend
+2025-01-15,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,43.83,Random Forest + seasonal naive blend
+2025-01-16,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,45.36,Random Forest + seasonal naive blend
+2025-01-17,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,46.44,Random Forest + seasonal naive blend
+2025-01-18,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,60.61,Random Forest + seasonal naive blend
+2025-01-19,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,57.16,Random Forest + seasonal naive blend
+2025-01-20,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,44.17,Random Forest + seasonal naive blend
+2025-01-21,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,43.1,Random Forest + seasonal naive blend
+2025-01-22,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,43.72,Random Forest + seasonal naive blend
+2025-01-23,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,45.33,Random Forest + seasonal naive blend
+2025-01-24,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,46.41,Random Forest + seasonal naive blend
+2025-01-25,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,58.54,Random Forest + seasonal naive blend
+2025-01-26,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,55.24,Random Forest + seasonal naive blend
+2025-01-27,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,44.98,Random Forest + seasonal naive blend
+2025-01-28,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,43.79,Random Forest + seasonal naive blend
+2025-01-29,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,44.58,Random Forest + seasonal naive blend
+2025-01-30,S002,Bengaluru East,P001,Basmati Rice 5kg,Grocery,DailyMart,45.93,Random Forest + seasonal naive blend
+2025-01-01,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,58.69,Random Forest + seasonal naive blend
+2025-01-02,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,58.9,Random Forest + seasonal naive blend
+2025-01-03,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,61.12,Random Forest + seasonal naive blend
+2025-01-04,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,85.97,Random Forest + seasonal naive blend
+2025-01-05,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,83.28,Random Forest + seasonal naive blend
+2025-01-06,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,64.49,Random Forest + seasonal naive blend
+2025-01-07,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,62.5,Random Forest + seasonal naive blend
+2025-01-08,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,60.88,Random Forest + seasonal naive blend
+2025-01-09,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,61.58,Random Forest + seasonal naive blend
+2025-01-10,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,62.24,Random Forest + seasonal naive blend
+2025-01-11,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,84.98,Random Forest + seasonal naive blend
+2025-01-12,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,82.22,Random Forest + seasonal naive blend
+2025-01-13,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,65.44,Random Forest + seasonal naive blend
+2025-01-14,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,63.46,Random Forest + seasonal naive blend
+2025-01-15,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,61.72,Random Forest + seasonal naive blend
+2025-01-16,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,62.4,Random Forest + seasonal naive blend
+2025-01-17,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,63.29,Random Forest + seasonal naive blend
+2025-01-18,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,87.22,Random Forest + seasonal naive blend
+2025-01-19,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,84.29,Random Forest + seasonal naive blend
+2025-01-20,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,65.55,Random Forest + seasonal naive blend
+2025-01-21,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,63.63,Random Forest + seasonal naive blend
+2025-01-22,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,62.31,Random Forest + seasonal naive blend
+2025-01-23,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,62.69,Random Forest + seasonal naive blend
+2025-01-24,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,63.35,Random Forest + seasonal naive blend
+2025-01-25,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,88.01,Random Forest + seasonal naive blend
+2025-01-26,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,83.79,Random Forest + seasonal naive blend
+2025-01-27,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,63.88,Random Forest + seasonal naive blend
+2025-01-28,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,62.1,Random Forest + seasonal naive blend
+2025-01-29,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,60.77,Random Forest + seasonal naive blend
+2025-01-30,S002,Bengaluru East,P002,Sunflower Oil 1L,Grocery,KitchenPlus,61.05,Random Forest + seasonal naive blend
+2025-01-01,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,45.0,Random Forest + seasonal naive blend
+2025-01-02,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,48.51,Random Forest + seasonal naive blend
+2025-01-03,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,45.71,Random Forest + seasonal naive blend
+2025-01-04,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,57.76,Random Forest + seasonal naive blend
+2025-01-05,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,59.16,Random Forest + seasonal naive blend
+2025-01-06,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,49.1,Random Forest + seasonal naive blend
+2025-01-07,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,45.6,Random Forest + seasonal naive blend
+2025-01-08,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,48.97,Random Forest + seasonal naive blend
+2025-01-09,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,52.49,Random Forest + seasonal naive blend
+2025-01-10,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,49.44,Random Forest + seasonal naive blend
+2025-01-11,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,59.06,Random Forest + seasonal naive blend
+2025-01-12,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,60.61,Random Forest + seasonal naive blend
+2025-01-13,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.66,Random Forest + seasonal naive blend
+2025-01-14,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,48.0,Random Forest + seasonal naive blend
+2025-01-15,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,48.7,Random Forest + seasonal naive blend
+2025-01-16,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,51.97,Random Forest + seasonal naive blend
+2025-01-17,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.06,Random Forest + seasonal naive blend
+2025-01-18,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,61.56,Random Forest + seasonal naive blend
+2025-01-19,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,62.72,Random Forest + seasonal naive blend
+2025-01-20,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.83,Random Forest + seasonal naive blend
+2025-01-21,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,48.32,Random Forest + seasonal naive blend
+2025-01-22,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,49.44,Random Forest + seasonal naive blend
+2025-01-23,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,52.8,Random Forest + seasonal naive blend
+2025-01-24,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.44,Random Forest + seasonal naive blend
+2025-01-25,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,60.04,Random Forest + seasonal naive blend
+2025-01-26,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,61.09,Random Forest + seasonal naive blend
+2025-01-27,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,50.87,Random Forest + seasonal naive blend
+2025-01-28,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,48.52,Random Forest + seasonal naive blend
+2025-01-29,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,49.65,Random Forest + seasonal naive blend
+2025-01-30,S002,Bengaluru East,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,52.78,Random Forest + seasonal naive blend
+2025-01-01,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,121.52,Random Forest + seasonal naive blend
+2025-01-02,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,119.19,Random Forest + seasonal naive blend
+2025-01-03,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,152.39,Random Forest + seasonal naive blend
+2025-01-04,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,157.55,Random Forest + seasonal naive blend
+2025-01-05,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,168.23,Random Forest + seasonal naive blend
+2025-01-06,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,142.91,Random Forest + seasonal naive blend
+2025-01-07,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,144.86,Random Forest + seasonal naive blend
+2025-01-08,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,134.84,Random Forest + seasonal naive blend
+2025-01-09,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,131.42,Random Forest + seasonal naive blend
+2025-01-10,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,134.56,Random Forest + seasonal naive blend
+2025-01-11,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,156.03,Random Forest + seasonal naive blend
+2025-01-12,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,167.21,Random Forest + seasonal naive blend
+2025-01-13,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,131.85,Random Forest + seasonal naive blend
+2025-01-14,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,141.64,Random Forest + seasonal naive blend
+2025-01-15,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,130.71,Random Forest + seasonal naive blend
+2025-01-16,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,127.09,Random Forest + seasonal naive blend
+2025-01-17,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,137.29,Random Forest + seasonal naive blend
+2025-01-18,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,161.75,Random Forest + seasonal naive blend
+2025-01-19,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,173.47,Random Forest + seasonal naive blend
+2025-01-20,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,134.38,Random Forest + seasonal naive blend
+2025-01-21,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,140.17,Random Forest + seasonal naive blend
+2025-01-22,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,133.46,Random Forest + seasonal naive blend
+2025-01-23,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,128.75,Random Forest + seasonal naive blend
+2025-01-24,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,134.88,Random Forest + seasonal naive blend
+2025-01-25,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,162.57,Random Forest + seasonal naive blend
+2025-01-26,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,173.73,Random Forest + seasonal naive blend
+2025-01-27,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,132.79,Random Forest + seasonal naive blend
+2025-01-28,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,140.24,Random Forest + seasonal naive blend
+2025-01-29,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,131.16,Random Forest + seasonal naive blend
+2025-01-30,S002,Bengaluru East,P004,Milk 1L,Dairy,FreshFarm,127.8,Random Forest + seasonal naive blend
+2025-01-01,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,84.38,Random Forest + seasonal naive blend
+2025-01-02,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,83.55,Random Forest + seasonal naive blend
+2025-01-03,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,81.15,Random Forest + seasonal naive blend
+2025-01-04,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,105.1,Random Forest + seasonal naive blend
+2025-01-05,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,104.04,Random Forest + seasonal naive blend
+2025-01-06,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,78.07,Random Forest + seasonal naive blend
+2025-01-07,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,81.96,Random Forest + seasonal naive blend
+2025-01-08,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,81.41,Random Forest + seasonal naive blend
+2025-01-09,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,81.9,Random Forest + seasonal naive blend
+2025-01-10,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,81.38,Random Forest + seasonal naive blend
+2025-01-11,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,102.14,Random Forest + seasonal naive blend
+2025-01-12,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,102.56,Random Forest + seasonal naive blend
+2025-01-13,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,74.81,Random Forest + seasonal naive blend
+2025-01-14,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,79.81,Random Forest + seasonal naive blend
+2025-01-15,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,78.37,Random Forest + seasonal naive blend
+2025-01-16,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,78.09,Random Forest + seasonal naive blend
+2025-01-17,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,73.91,Random Forest + seasonal naive blend
+2025-01-18,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,102.37,Random Forest + seasonal naive blend
+2025-01-19,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,101.83,Random Forest + seasonal naive blend
+2025-01-20,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,71.63,Random Forest + seasonal naive blend
+2025-01-21,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,76.71,Random Forest + seasonal naive blend
+2025-01-22,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,77.17,Random Forest + seasonal naive blend
+2025-01-23,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,77.1,Random Forest + seasonal naive blend
+2025-01-24,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,75.51,Random Forest + seasonal naive blend
+2025-01-25,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,101.26,Random Forest + seasonal naive blend
+2025-01-26,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,100.15,Random Forest + seasonal naive blend
+2025-01-27,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,68.91,Random Forest + seasonal naive blend
+2025-01-28,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,77.29,Random Forest + seasonal naive blend
+2025-01-29,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,74.51,Random Forest + seasonal naive blend
+2025-01-30,S002,Bengaluru East,P005,Curd 500g,Dairy,FreshFarm,74.56,Random Forest + seasonal naive blend
+2025-01-01,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,14.52,Random Forest + seasonal naive blend
+2025-01-02,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,14.23,Random Forest + seasonal naive blend
+2025-01-03,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,14.76,Random Forest + seasonal naive blend
+2025-01-04,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,17.06,Random Forest + seasonal naive blend
+2025-01-05,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,17.31,Random Forest + seasonal naive blend
+2025-01-06,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,13.81,Random Forest + seasonal naive blend
+2025-01-07,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,13.32,Random Forest + seasonal naive blend
+2025-01-08,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,14.35,Random Forest + seasonal naive blend
+2025-01-09,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,13.8,Random Forest + seasonal naive blend
+2025-01-10,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,14.29,Random Forest + seasonal naive blend
+2025-01-11,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,16.4,Random Forest + seasonal naive blend
+2025-01-12,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,16.76,Random Forest + seasonal naive blend
+2025-01-13,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,13.31,Random Forest + seasonal naive blend
+2025-01-14,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,12.77,Random Forest + seasonal naive blend
+2025-01-15,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,14.24,Random Forest + seasonal naive blend
+2025-01-16,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,13.79,Random Forest + seasonal naive blend
+2025-01-17,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,14.37,Random Forest + seasonal naive blend
+2025-01-18,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,16.47,Random Forest + seasonal naive blend
+2025-01-19,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,16.7,Random Forest + seasonal naive blend
+2025-01-20,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,13.42,Random Forest + seasonal naive blend
+2025-01-21,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,12.76,Random Forest + seasonal naive blend
+2025-01-22,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,14.05,Random Forest + seasonal naive blend
+2025-01-23,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,13.52,Random Forest + seasonal naive blend
+2025-01-24,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,14.13,Random Forest + seasonal naive blend
+2025-01-25,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,15.55,Random Forest + seasonal naive blend
+2025-01-26,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,15.9,Random Forest + seasonal naive blend
+2025-01-27,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,13.27,Random Forest + seasonal naive blend
+2025-01-28,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,12.72,Random Forest + seasonal naive blend
+2025-01-29,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,14.04,Random Forest + seasonal naive blend
+2025-01-30,S002,Bengaluru East,P006,Shampoo 650ml,Personal Care,GlowCare,13.59,Random Forest + seasonal naive blend
+2025-01-01,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,20.73,Random Forest + seasonal naive blend
+2025-01-02,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,19.24,Random Forest + seasonal naive blend
+2025-01-03,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,20.67,Random Forest + seasonal naive blend
+2025-01-04,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,25.72,Random Forest + seasonal naive blend
+2025-01-05,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,26.14,Random Forest + seasonal naive blend
+2025-01-06,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,21.69,Random Forest + seasonal naive blend
+2025-01-07,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,20.63,Random Forest + seasonal naive blend
+2025-01-08,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,22.35,Random Forest + seasonal naive blend
+2025-01-09,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,20.53,Random Forest + seasonal naive blend
+2025-01-10,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,21.87,Random Forest + seasonal naive blend
+2025-01-11,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,25.74,Random Forest + seasonal naive blend
+2025-01-12,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,26.46,Random Forest + seasonal naive blend
+2025-01-13,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,22.39,Random Forest + seasonal naive blend
+2025-01-14,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,21.62,Random Forest + seasonal naive blend
+2025-01-15,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,22.7,Random Forest + seasonal naive blend
+2025-01-16,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,20.67,Random Forest + seasonal naive blend
+2025-01-17,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,21.8,Random Forest + seasonal naive blend
+2025-01-18,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,26.14,Random Forest + seasonal naive blend
+2025-01-19,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,26.75,Random Forest + seasonal naive blend
+2025-01-20,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,22.38,Random Forest + seasonal naive blend
+2025-01-21,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,21.53,Random Forest + seasonal naive blend
+2025-01-22,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,22.55,Random Forest + seasonal naive blend
+2025-01-23,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,20.6,Random Forest + seasonal naive blend
+2025-01-24,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,21.81,Random Forest + seasonal naive blend
+2025-01-25,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,26.26,Random Forest + seasonal naive blend
+2025-01-26,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,26.99,Random Forest + seasonal naive blend
+2025-01-27,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,22.41,Random Forest + seasonal naive blend
+2025-01-28,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,21.51,Random Forest + seasonal naive blend
+2025-01-29,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,22.56,Random Forest + seasonal naive blend
+2025-01-30,S002,Bengaluru East,P007,Toothpaste 200g,Personal Care,SmilePro,20.61,Random Forest + seasonal naive blend
+2025-01-01,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.22,Random Forest + seasonal naive blend
+2025-01-02,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.61,Random Forest + seasonal naive blend
+2025-01-03,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.74,Random Forest + seasonal naive blend
+2025-01-04,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,23.64,Random Forest + seasonal naive blend
+2025-01-05,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,23.13,Random Forest + seasonal naive blend
+2025-01-06,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.46,Random Forest + seasonal naive blend
+2025-01-07,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.51,Random Forest + seasonal naive blend
+2025-01-08,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.99,Random Forest + seasonal naive blend
+2025-01-09,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.59,Random Forest + seasonal naive blend
+2025-01-10,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.73,Random Forest + seasonal naive blend
+2025-01-11,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,23.49,Random Forest + seasonal naive blend
+2025-01-12,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,23.3,Random Forest + seasonal naive blend
+2025-01-13,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.37,Random Forest + seasonal naive blend
+2025-01-14,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.45,Random Forest + seasonal naive blend
+2025-01-15,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.08,Random Forest + seasonal naive blend
+2025-01-16,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.5,Random Forest + seasonal naive blend
+2025-01-17,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.64,Random Forest + seasonal naive blend
+2025-01-18,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,23.63,Random Forest + seasonal naive blend
+2025-01-19,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,23.34,Random Forest + seasonal naive blend
+2025-01-20,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.33,Random Forest + seasonal naive blend
+2025-01-21,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.34,Random Forest + seasonal naive blend
+2025-01-22,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.77,Random Forest + seasonal naive blend
+2025-01-23,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.44,Random Forest + seasonal naive blend
+2025-01-24,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.62,Random Forest + seasonal naive blend
+2025-01-25,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,23.34,Random Forest + seasonal naive blend
+2025-01-26,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,23.07,Random Forest + seasonal naive blend
+2025-01-27,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.11,Random Forest + seasonal naive blend
+2025-01-28,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.13,Random Forest + seasonal naive blend
+2025-01-29,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.58,Random Forest + seasonal naive blend
+2025-01-30,S002,Bengaluru East,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.28,Random Forest + seasonal naive blend
+2025-01-01,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.18,Random Forest + seasonal naive blend
+2025-01-02,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.45,Random Forest + seasonal naive blend
+2025-01-03,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,36.8,Random Forest + seasonal naive blend
+2025-01-04,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,42.73,Random Forest + seasonal naive blend
+2025-01-05,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,47.18,Random Forest + seasonal naive blend
+2025-01-06,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.93,Random Forest + seasonal naive blend
+2025-01-07,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,44.01,Random Forest + seasonal naive blend
+2025-01-08,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.25,Random Forest + seasonal naive blend
+2025-01-09,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.52,Random Forest + seasonal naive blend
+2025-01-10,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,37.12,Random Forest + seasonal naive blend
+2025-01-11,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,40.77,Random Forest + seasonal naive blend
+2025-01-12,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,45.84,Random Forest + seasonal naive blend
+2025-01-13,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.99,Random Forest + seasonal naive blend
+2025-01-14,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,42.67,Random Forest + seasonal naive blend
+2025-01-15,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.6,Random Forest + seasonal naive blend
+2025-01-16,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.39,Random Forest + seasonal naive blend
+2025-01-17,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,36.66,Random Forest + seasonal naive blend
+2025-01-18,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,41.72,Random Forest + seasonal naive blend
+2025-01-19,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,45.69,Random Forest + seasonal naive blend
+2025-01-20,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.08,Random Forest + seasonal naive blend
+2025-01-21,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,42.02,Random Forest + seasonal naive blend
+2025-01-22,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,37.55,Random Forest + seasonal naive blend
+2025-01-23,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,37.29,Random Forest + seasonal naive blend
+2025-01-24,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,35.92,Random Forest + seasonal naive blend
+2025-01-25,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,41.77,Random Forest + seasonal naive blend
+2025-01-26,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,45.75,Random Forest + seasonal naive blend
+2025-01-27,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.63,Random Forest + seasonal naive blend
+2025-01-28,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,42.41,Random Forest + seasonal naive blend
+2025-01-29,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,37.55,Random Forest + seasonal naive blend
+2025-01-30,S002,Bengaluru East,P009,Dark Chocolate 100g,Snacks,ChocoBite,37.83,Random Forest + seasonal naive blend
+2025-01-01,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,69.73,Random Forest + seasonal naive blend
+2025-01-02,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,71.2,Random Forest + seasonal naive blend
+2025-01-03,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,69.88,Random Forest + seasonal naive blend
+2025-01-04,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,82.8,Random Forest + seasonal naive blend
+2025-01-05,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,84.19,Random Forest + seasonal naive blend
+2025-01-06,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,67.53,Random Forest + seasonal naive blend
+2025-01-07,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,65.52,Random Forest + seasonal naive blend
+2025-01-08,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,64.64,Random Forest + seasonal naive blend
+2025-01-09,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,65.95,Random Forest + seasonal naive blend
+2025-01-10,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,65.18,Random Forest + seasonal naive blend
+2025-01-11,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,80.76,Random Forest + seasonal naive blend
+2025-01-12,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,81.77,Random Forest + seasonal naive blend
+2025-01-13,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,64.49,Random Forest + seasonal naive blend
+2025-01-14,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,63.83,Random Forest + seasonal naive blend
+2025-01-15,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,65.53,Random Forest + seasonal naive blend
+2025-01-16,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,67.42,Random Forest + seasonal naive blend
+2025-01-17,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,66.5,Random Forest + seasonal naive blend
+2025-01-18,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,79.38,Random Forest + seasonal naive blend
+2025-01-19,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,82.73,Random Forest + seasonal naive blend
+2025-01-20,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,66.24,Random Forest + seasonal naive blend
+2025-01-21,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,64.78,Random Forest + seasonal naive blend
+2025-01-22,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,65.28,Random Forest + seasonal naive blend
+2025-01-23,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,66.86,Random Forest + seasonal naive blend
+2025-01-24,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,64.86,Random Forest + seasonal naive blend
+2025-01-25,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,80.59,Random Forest + seasonal naive blend
+2025-01-26,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,82.99,Random Forest + seasonal naive blend
+2025-01-27,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,65.04,Random Forest + seasonal naive blend
+2025-01-28,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,63.24,Random Forest + seasonal naive blend
+2025-01-29,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,64.23,Random Forest + seasonal naive blend
+2025-01-30,S002,Bengaluru East,P010,Potato Chips 150g,Snacks,Crunchy,66.24,Random Forest + seasonal naive blend
+2025-01-01,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,19.6,Random Forest + seasonal naive blend
+2025-01-02,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.27,Random Forest + seasonal naive blend
+2025-01-03,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.8,Random Forest + seasonal naive blend
+2025-01-04,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,25.01,Random Forest + seasonal naive blend
+2025-01-05,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,23.17,Random Forest + seasonal naive blend
+2025-01-06,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.88,Random Forest + seasonal naive blend
+2025-01-07,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,19.29,Random Forest + seasonal naive blend
+2025-01-08,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,19.44,Random Forest + seasonal naive blend
+2025-01-09,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.1,Random Forest + seasonal naive blend
+2025-01-10,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.51,Random Forest + seasonal naive blend
+2025-01-11,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,25.03,Random Forest + seasonal naive blend
+2025-01-12,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,23.43,Random Forest + seasonal naive blend
+2025-01-13,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.39,Random Forest + seasonal naive blend
+2025-01-14,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.93,Random Forest + seasonal naive blend
+2025-01-15,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.96,Random Forest + seasonal naive blend
+2025-01-16,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,17.77,Random Forest + seasonal naive blend
+2025-01-17,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.21,Random Forest + seasonal naive blend
+2025-01-18,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,25.01,Random Forest + seasonal naive blend
+2025-01-19,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,23.71,Random Forest + seasonal naive blend
+2025-01-20,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.41,Random Forest + seasonal naive blend
+2025-01-21,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.95,Random Forest + seasonal naive blend
+2025-01-22,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,19.16,Random Forest + seasonal naive blend
+2025-01-23,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,17.72,Random Forest + seasonal naive blend
+2025-01-24,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.19,Random Forest + seasonal naive blend
+2025-01-25,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,25.03,Random Forest + seasonal naive blend
+2025-01-26,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,23.42,Random Forest + seasonal naive blend
+2025-01-27,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.24,Random Forest + seasonal naive blend
+2025-01-28,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.78,Random Forest + seasonal naive blend
+2025-01-29,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,18.69,Random Forest + seasonal naive blend
+2025-01-30,S002,Bengaluru East,P011,Instant Coffee 200g,Beverages,CafePeak,17.47,Random Forest + seasonal naive blend
+2025-01-01,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,14.55,Random Forest + seasonal naive blend
+2025-01-02,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.58,Random Forest + seasonal naive blend
+2025-01-03,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.36,Random Forest + seasonal naive blend
+2025-01-04,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,17.04,Random Forest + seasonal naive blend
+2025-01-05,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,16.68,Random Forest + seasonal naive blend
+2025-01-06,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.19,Random Forest + seasonal naive blend
+2025-01-07,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,14.02,Random Forest + seasonal naive blend
+2025-01-08,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,14.33,Random Forest + seasonal naive blend
+2025-01-09,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.41,Random Forest + seasonal naive blend
+2025-01-10,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.23,Random Forest + seasonal naive blend
+2025-01-11,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,16.74,Random Forest + seasonal naive blend
+2025-01-12,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,16.65,Random Forest + seasonal naive blend
+2025-01-13,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.98,Random Forest + seasonal naive blend
+2025-01-14,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.64,Random Forest + seasonal naive blend
+2025-01-15,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,14.11,Random Forest + seasonal naive blend
+2025-01-16,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.34,Random Forest + seasonal naive blend
+2025-01-17,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.16,Random Forest + seasonal naive blend
+2025-01-18,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,16.41,Random Forest + seasonal naive blend
+2025-01-19,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,16.37,Random Forest + seasonal naive blend
+2025-01-20,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.92,Random Forest + seasonal naive blend
+2025-01-21,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.59,Random Forest + seasonal naive blend
+2025-01-22,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,14.15,Random Forest + seasonal naive blend
+2025-01-23,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.41,Random Forest + seasonal naive blend
+2025-01-24,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.25,Random Forest + seasonal naive blend
+2025-01-25,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,16.37,Random Forest + seasonal naive blend
+2025-01-26,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,16.27,Random Forest + seasonal naive blend
+2025-01-27,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.93,Random Forest + seasonal naive blend
+2025-01-28,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.58,Random Forest + seasonal naive blend
+2025-01-29,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,14.16,Random Forest + seasonal naive blend
+2025-01-30,S002,Bengaluru East,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.41,Random Forest + seasonal naive blend
+2025-01-01,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,34.06,Random Forest + seasonal naive blend
+2025-01-02,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,33.85,Random Forest + seasonal naive blend
+2025-01-03,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,32.88,Random Forest + seasonal naive blend
+2025-01-04,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,40.74,Random Forest + seasonal naive blend
+2025-01-05,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,41.94,Random Forest + seasonal naive blend
+2025-01-06,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,38.03,Random Forest + seasonal naive blend
+2025-01-07,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,34.55,Random Forest + seasonal naive blend
+2025-01-08,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,33.61,Random Forest + seasonal naive blend
+2025-01-09,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,33.2,Random Forest + seasonal naive blend
+2025-01-10,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,32.8,Random Forest + seasonal naive blend
+2025-01-11,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,40.95,Random Forest + seasonal naive blend
+2025-01-12,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,42.25,Random Forest + seasonal naive blend
+2025-01-13,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,37.59,Random Forest + seasonal naive blend
+2025-01-14,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,34.07,Random Forest + seasonal naive blend
+2025-01-15,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,33.66,Random Forest + seasonal naive blend
+2025-01-16,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,33.36,Random Forest + seasonal naive blend
+2025-01-17,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,32.38,Random Forest + seasonal naive blend
+2025-01-18,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,39.44,Random Forest + seasonal naive blend
+2025-01-19,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,40.03,Random Forest + seasonal naive blend
+2025-01-20,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,37.15,Random Forest + seasonal naive blend
+2025-01-21,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,33.73,Random Forest + seasonal naive blend
+2025-01-22,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,33.38,Random Forest + seasonal naive blend
+2025-01-23,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,32.92,Random Forest + seasonal naive blend
+2025-01-24,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,31.99,Random Forest + seasonal naive blend
+2025-01-25,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,38.48,Random Forest + seasonal naive blend
+2025-01-26,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,39.48,Random Forest + seasonal naive blend
+2025-01-27,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,37.6,Random Forest + seasonal naive blend
+2025-01-28,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,33.93,Random Forest + seasonal naive blend
+2025-01-29,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,33.48,Random Forest + seasonal naive blend
+2025-01-30,S003,Jaipur City,P001,Basmati Rice 5kg,Grocery,DailyMart,33.03,Random Forest + seasonal naive blend
+2025-01-01,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,44.0,Random Forest + seasonal naive blend
+2025-01-02,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,46.16,Random Forest + seasonal naive blend
+2025-01-03,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,45.2,Random Forest + seasonal naive blend
+2025-01-04,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,57.93,Random Forest + seasonal naive blend
+2025-01-05,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,59.15,Random Forest + seasonal naive blend
+2025-01-06,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,49.02,Random Forest + seasonal naive blend
+2025-01-07,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,49.23,Random Forest + seasonal naive blend
+2025-01-08,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,45.57,Random Forest + seasonal naive blend
+2025-01-09,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,48.72,Random Forest + seasonal naive blend
+2025-01-10,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,48.51,Random Forest + seasonal naive blend
+2025-01-11,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,57.24,Random Forest + seasonal naive blend
+2025-01-12,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,59.82,Random Forest + seasonal naive blend
+2025-01-13,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,50.41,Random Forest + seasonal naive blend
+2025-01-14,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,50.28,Random Forest + seasonal naive blend
+2025-01-15,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,46.62,Random Forest + seasonal naive blend
+2025-01-16,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,50.02,Random Forest + seasonal naive blend
+2025-01-17,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,49.43,Random Forest + seasonal naive blend
+2025-01-18,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,58.21,Random Forest + seasonal naive blend
+2025-01-19,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,59.36,Random Forest + seasonal naive blend
+2025-01-20,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,50.78,Random Forest + seasonal naive blend
+2025-01-21,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,51.21,Random Forest + seasonal naive blend
+2025-01-22,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,47.45,Random Forest + seasonal naive blend
+2025-01-23,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,50.83,Random Forest + seasonal naive blend
+2025-01-24,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,49.68,Random Forest + seasonal naive blend
+2025-01-25,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,57.71,Random Forest + seasonal naive blend
+2025-01-26,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,59.9,Random Forest + seasonal naive blend
+2025-01-27,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,50.85,Random Forest + seasonal naive blend
+2025-01-28,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,50.15,Random Forest + seasonal naive blend
+2025-01-29,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,46.98,Random Forest + seasonal naive blend
+2025-01-30,S003,Jaipur City,P002,Sunflower Oil 1L,Grocery,KitchenPlus,49.99,Random Forest + seasonal naive blend
+2025-01-01,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,37.18,Random Forest + seasonal naive blend
+2025-01-02,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,37.27,Random Forest + seasonal naive blend
+2025-01-03,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,36.23,Random Forest + seasonal naive blend
+2025-01-04,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,46.73,Random Forest + seasonal naive blend
+2025-01-05,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,43.99,Random Forest + seasonal naive blend
+2025-01-06,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,36.17,Random Forest + seasonal naive blend
+2025-01-07,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,37.8,Random Forest + seasonal naive blend
+2025-01-08,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,35.58,Random Forest + seasonal naive blend
+2025-01-09,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,36.3,Random Forest + seasonal naive blend
+2025-01-10,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,34.55,Random Forest + seasonal naive blend
+2025-01-11,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,44.46,Random Forest + seasonal naive blend
+2025-01-12,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,42.79,Random Forest + seasonal naive blend
+2025-01-13,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,35.55,Random Forest + seasonal naive blend
+2025-01-14,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,36.89,Random Forest + seasonal naive blend
+2025-01-15,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,36.79,Random Forest + seasonal naive blend
+2025-01-16,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,37.17,Random Forest + seasonal naive blend
+2025-01-17,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,35.92,Random Forest + seasonal naive blend
+2025-01-18,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,45.65,Random Forest + seasonal naive blend
+2025-01-19,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,44.12,Random Forest + seasonal naive blend
+2025-01-20,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,35.7,Random Forest + seasonal naive blend
+2025-01-21,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,37.24,Random Forest + seasonal naive blend
+2025-01-22,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,37.01,Random Forest + seasonal naive blend
+2025-01-23,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,37.66,Random Forest + seasonal naive blend
+2025-01-24,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,36.64,Random Forest + seasonal naive blend
+2025-01-25,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,44.35,Random Forest + seasonal naive blend
+2025-01-26,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,42.86,Random Forest + seasonal naive blend
+2025-01-27,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,35.92,Random Forest + seasonal naive blend
+2025-01-28,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,37.44,Random Forest + seasonal naive blend
+2025-01-29,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,37.65,Random Forest + seasonal naive blend
+2025-01-30,S003,Jaipur City,P003,Whole Wheat Atta 10kg,Grocery,DailyMart,37.96,Random Forest + seasonal naive blend
+2025-01-01,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,91.32,Random Forest + seasonal naive blend
+2025-01-02,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,94.17,Random Forest + seasonal naive blend
+2025-01-03,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,91.03,Random Forest + seasonal naive blend
+2025-01-04,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,106.74,Random Forest + seasonal naive blend
+2025-01-05,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,109.66,Random Forest + seasonal naive blend
+2025-01-06,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,90.87,Random Forest + seasonal naive blend
+2025-01-07,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,84.41,Random Forest + seasonal naive blend
+2025-01-08,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,87.37,Random Forest + seasonal naive blend
+2025-01-09,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,90.78,Random Forest + seasonal naive blend
+2025-01-10,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,82.75,Random Forest + seasonal naive blend
+2025-01-11,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,109.86,Random Forest + seasonal naive blend
+2025-01-12,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,112.13,Random Forest + seasonal naive blend
+2025-01-13,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,83.43,Random Forest + seasonal naive blend
+2025-01-14,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,83.49,Random Forest + seasonal naive blend
+2025-01-15,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,85.74,Random Forest + seasonal naive blend
+2025-01-16,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,90.22,Random Forest + seasonal naive blend
+2025-01-17,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,83.57,Random Forest + seasonal naive blend
+2025-01-18,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,105.58,Random Forest + seasonal naive blend
+2025-01-19,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,111.91,Random Forest + seasonal naive blend
+2025-01-20,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,84.05,Random Forest + seasonal naive blend
+2025-01-21,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,82.88,Random Forest + seasonal naive blend
+2025-01-22,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,85.19,Random Forest + seasonal naive blend
+2025-01-23,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,88.89,Random Forest + seasonal naive blend
+2025-01-24,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,81.96,Random Forest + seasonal naive blend
+2025-01-25,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,103.52,Random Forest + seasonal naive blend
+2025-01-26,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,110.41,Random Forest + seasonal naive blend
+2025-01-27,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,83.55,Random Forest + seasonal naive blend
+2025-01-28,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,82.43,Random Forest + seasonal naive blend
+2025-01-29,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,85.01,Random Forest + seasonal naive blend
+2025-01-30,S003,Jaipur City,P004,Milk 1L,Dairy,FreshFarm,89.11,Random Forest + seasonal naive blend
+2025-01-01,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,62.41,Random Forest + seasonal naive blend
+2025-01-02,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,57.54,Random Forest + seasonal naive blend
+2025-01-03,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,58.44,Random Forest + seasonal naive blend
+2025-01-04,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,75.07,Random Forest + seasonal naive blend
+2025-01-05,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,75.03,Random Forest + seasonal naive blend
+2025-01-06,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,58.31,Random Forest + seasonal naive blend
+2025-01-07,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,58.57,Random Forest + seasonal naive blend
+2025-01-08,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,62.03,Random Forest + seasonal naive blend
+2025-01-09,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,58.07,Random Forest + seasonal naive blend
+2025-01-10,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,58.4,Random Forest + seasonal naive blend
+2025-01-11,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,73.68,Random Forest + seasonal naive blend
+2025-01-12,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,73.19,Random Forest + seasonal naive blend
+2025-01-13,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,58.52,Random Forest + seasonal naive blend
+2025-01-14,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,59.0,Random Forest + seasonal naive blend
+2025-01-15,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,62.44,Random Forest + seasonal naive blend
+2025-01-16,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,58.37,Random Forest + seasonal naive blend
+2025-01-17,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,59.21,Random Forest + seasonal naive blend
+2025-01-18,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,76.19,Random Forest + seasonal naive blend
+2025-01-19,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,75.2,Random Forest + seasonal naive blend
+2025-01-20,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,58.76,Random Forest + seasonal naive blend
+2025-01-21,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,58.96,Random Forest + seasonal naive blend
+2025-01-22,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,62.61,Random Forest + seasonal naive blend
+2025-01-23,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,58.23,Random Forest + seasonal naive blend
+2025-01-24,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,59.18,Random Forest + seasonal naive blend
+2025-01-25,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,76.42,Random Forest + seasonal naive blend
+2025-01-26,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,75.87,Random Forest + seasonal naive blend
+2025-01-27,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,59.29,Random Forest + seasonal naive blend
+2025-01-28,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,59.37,Random Forest + seasonal naive blend
+2025-01-29,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,63.02,Random Forest + seasonal naive blend
+2025-01-30,S003,Jaipur City,P005,Curd 500g,Dairy,FreshFarm,58.68,Random Forest + seasonal naive blend
+2025-01-01,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.37,Random Forest + seasonal naive blend
+2025-01-02,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.26,Random Forest + seasonal naive blend
+2025-01-03,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.82,Random Forest + seasonal naive blend
+2025-01-04,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,13.1,Random Forest + seasonal naive blend
+2025-01-05,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,13.13,Random Forest + seasonal naive blend
+2025-01-06,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.46,Random Forest + seasonal naive blend
+2025-01-07,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.81,Random Forest + seasonal naive blend
+2025-01-08,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.51,Random Forest + seasonal naive blend
+2025-01-09,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.38,Random Forest + seasonal naive blend
+2025-01-10,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.81,Random Forest + seasonal naive blend
+2025-01-11,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,13.28,Random Forest + seasonal naive blend
+2025-01-12,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,13.56,Random Forest + seasonal naive blend
+2025-01-13,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.55,Random Forest + seasonal naive blend
+2025-01-14,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.88,Random Forest + seasonal naive blend
+2025-01-15,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.62,Random Forest + seasonal naive blend
+2025-01-16,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.74,Random Forest + seasonal naive blend
+2025-01-17,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,12.15,Random Forest + seasonal naive blend
+2025-01-18,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,13.77,Random Forest + seasonal naive blend
+2025-01-19,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,13.6,Random Forest + seasonal naive blend
+2025-01-20,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.87,Random Forest + seasonal naive blend
+2025-01-21,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,12.21,Random Forest + seasonal naive blend
+2025-01-22,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.86,Random Forest + seasonal naive blend
+2025-01-23,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.72,Random Forest + seasonal naive blend
+2025-01-24,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,12.2,Random Forest + seasonal naive blend
+2025-01-25,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,13.68,Random Forest + seasonal naive blend
+2025-01-26,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,13.79,Random Forest + seasonal naive blend
+2025-01-27,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.9,Random Forest + seasonal naive blend
+2025-01-28,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,12.24,Random Forest + seasonal naive blend
+2025-01-29,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.91,Random Forest + seasonal naive blend
+2025-01-30,S003,Jaipur City,P006,Shampoo 650ml,Personal Care,GlowCare,11.76,Random Forest + seasonal naive blend
+2025-01-01,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,17.3,Random Forest + seasonal naive blend
+2025-01-02,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,17.78,Random Forest + seasonal naive blend
+2025-01-03,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.48,Random Forest + seasonal naive blend
+2025-01-04,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,20.95,Random Forest + seasonal naive blend
+2025-01-05,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,21.37,Random Forest + seasonal naive blend
+2025-01-06,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.7,Random Forest + seasonal naive blend
+2025-01-07,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.8,Random Forest + seasonal naive blend
+2025-01-08,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.77,Random Forest + seasonal naive blend
+2025-01-09,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,17.39,Random Forest + seasonal naive blend
+2025-01-10,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.2,Random Forest + seasonal naive blend
+2025-01-11,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,21.34,Random Forest + seasonal naive blend
+2025-01-12,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,21.92,Random Forest + seasonal naive blend
+2025-01-13,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.65,Random Forest + seasonal naive blend
+2025-01-14,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.88,Random Forest + seasonal naive blend
+2025-01-15,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.65,Random Forest + seasonal naive blend
+2025-01-16,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,17.28,Random Forest + seasonal naive blend
+2025-01-17,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.22,Random Forest + seasonal naive blend
+2025-01-18,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,20.91,Random Forest + seasonal naive blend
+2025-01-19,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,21.27,Random Forest + seasonal naive blend
+2025-01-20,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.36,Random Forest + seasonal naive blend
+2025-01-21,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.49,Random Forest + seasonal naive blend
+2025-01-22,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.49,Random Forest + seasonal naive blend
+2025-01-23,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,17.09,Random Forest + seasonal naive blend
+2025-01-24,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.01,Random Forest + seasonal naive blend
+2025-01-25,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,20.94,Random Forest + seasonal naive blend
+2025-01-26,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,21.44,Random Forest + seasonal naive blend
+2025-01-27,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.33,Random Forest + seasonal naive blend
+2025-01-28,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.46,Random Forest + seasonal naive blend
+2025-01-29,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.42,Random Forest + seasonal naive blend
+2025-01-30,S003,Jaipur City,P007,Toothpaste 200g,Personal Care,SmilePro,16.62,Random Forest + seasonal naive blend
+2025-01-01,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,14.49,Random Forest + seasonal naive blend
+2025-01-02,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,14.38,Random Forest + seasonal naive blend
+2025-01-03,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,13.66,Random Forest + seasonal naive blend
+2025-01-04,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,19.93,Random Forest + seasonal naive blend
+2025-01-05,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.43,Random Forest + seasonal naive blend
+2025-01-06,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,14.22,Random Forest + seasonal naive blend
+2025-01-07,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,14.38,Random Forest + seasonal naive blend
+2025-01-08,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,14.72,Random Forest + seasonal naive blend
+2025-01-09,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,14.52,Random Forest + seasonal naive blend
+2025-01-10,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,13.65,Random Forest + seasonal naive blend
+2025-01-11,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.88,Random Forest + seasonal naive blend
+2025-01-12,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,16.74,Random Forest + seasonal naive blend
+2025-01-13,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,14.16,Random Forest + seasonal naive blend
+2025-01-14,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,14.29,Random Forest + seasonal naive blend
+2025-01-15,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,14.54,Random Forest + seasonal naive blend
+2025-01-16,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,14.41,Random Forest + seasonal naive blend
+2025-01-17,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,13.64,Random Forest + seasonal naive blend
+2025-01-18,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.51,Random Forest + seasonal naive blend
+2025-01-19,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,16.84,Random Forest + seasonal naive blend
+2025-01-20,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,13.85,Random Forest + seasonal naive blend
+2025-01-21,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,14.0,Random Forest + seasonal naive blend
+2025-01-22,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,14.29,Random Forest + seasonal naive blend
+2025-01-23,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,14.14,Random Forest + seasonal naive blend
+2025-01-24,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,13.37,Random Forest + seasonal naive blend
+2025-01-25,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,18.73,Random Forest + seasonal naive blend
+2025-01-26,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,17.08,Random Forest + seasonal naive blend
+2025-01-27,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,13.76,Random Forest + seasonal naive blend
+2025-01-28,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,13.89,Random Forest + seasonal naive blend
+2025-01-29,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,14.15,Random Forest + seasonal naive blend
+2025-01-30,S003,Jaipur City,P008,Laundry Detergent 2kg,Home Care,CleanMax,13.97,Random Forest + seasonal naive blend
+2025-01-01,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,30.99,Random Forest + seasonal naive blend
+2025-01-02,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,31.06,Random Forest + seasonal naive blend
+2025-01-03,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,31.72,Random Forest + seasonal naive blend
+2025-01-04,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,36.05,Random Forest + seasonal naive blend
+2025-01-05,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,38.71,Random Forest + seasonal naive blend
+2025-01-06,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,29.27,Random Forest + seasonal naive blend
+2025-01-07,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,29.33,Random Forest + seasonal naive blend
+2025-01-08,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,30.6,Random Forest + seasonal naive blend
+2025-01-09,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,31.37,Random Forest + seasonal naive blend
+2025-01-10,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,32.16,Random Forest + seasonal naive blend
+2025-01-11,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,35.06,Random Forest + seasonal naive blend
+2025-01-12,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,35.26,Random Forest + seasonal naive blend
+2025-01-13,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,29.44,Random Forest + seasonal naive blend
+2025-01-14,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,29.66,Random Forest + seasonal naive blend
+2025-01-15,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,31.45,Random Forest + seasonal naive blend
+2025-01-16,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,31.55,Random Forest + seasonal naive blend
+2025-01-17,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,32.71,Random Forest + seasonal naive blend
+2025-01-18,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,35.15,Random Forest + seasonal naive blend
+2025-01-19,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,36.24,Random Forest + seasonal naive blend
+2025-01-20,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,29.01,Random Forest + seasonal naive blend
+2025-01-21,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,28.95,Random Forest + seasonal naive blend
+2025-01-22,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,30.08,Random Forest + seasonal naive blend
+2025-01-23,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,30.26,Random Forest + seasonal naive blend
+2025-01-24,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,30.91,Random Forest + seasonal naive blend
+2025-01-25,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,33.71,Random Forest + seasonal naive blend
+2025-01-26,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,35.35,Random Forest + seasonal naive blend
+2025-01-27,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,28.56,Random Forest + seasonal naive blend
+2025-01-28,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,28.54,Random Forest + seasonal naive blend
+2025-01-29,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,29.97,Random Forest + seasonal naive blend
+2025-01-30,S003,Jaipur City,P009,Dark Chocolate 100g,Snacks,ChocoBite,30.15,Random Forest + seasonal naive blend
+2025-01-01,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,51.79,Random Forest + seasonal naive blend
+2025-01-02,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,49.96,Random Forest + seasonal naive blend
+2025-01-03,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,52.0,Random Forest + seasonal naive blend
+2025-01-04,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,64.73,Random Forest + seasonal naive blend
+2025-01-05,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,61.55,Random Forest + seasonal naive blend
+2025-01-06,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,51.48,Random Forest + seasonal naive blend
+2025-01-07,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,46.9,Random Forest + seasonal naive blend
+2025-01-08,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,50.83,Random Forest + seasonal naive blend
+2025-01-09,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,50.04,Random Forest + seasonal naive blend
+2025-01-10,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,52.31,Random Forest + seasonal naive blend
+2025-01-11,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,58.87,Random Forest + seasonal naive blend
+2025-01-12,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,60.11,Random Forest + seasonal naive blend
+2025-01-13,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,50.77,Random Forest + seasonal naive blend
+2025-01-14,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,47.66,Random Forest + seasonal naive blend
+2025-01-15,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,50.77,Random Forest + seasonal naive blend
+2025-01-16,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,50.21,Random Forest + seasonal naive blend
+2025-01-17,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,52.35,Random Forest + seasonal naive blend
+2025-01-18,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,60.97,Random Forest + seasonal naive blend
+2025-01-19,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,62.13,Random Forest + seasonal naive blend
+2025-01-20,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,50.01,Random Forest + seasonal naive blend
+2025-01-21,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,47.71,Random Forest + seasonal naive blend
+2025-01-22,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,50.99,Random Forest + seasonal naive blend
+2025-01-23,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,50.25,Random Forest + seasonal naive blend
+2025-01-24,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,52.47,Random Forest + seasonal naive blend
+2025-01-25,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,59.04,Random Forest + seasonal naive blend
+2025-01-26,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,60.09,Random Forest + seasonal naive blend
+2025-01-27,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,50.45,Random Forest + seasonal naive blend
+2025-01-28,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,47.8,Random Forest + seasonal naive blend
+2025-01-29,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,51.37,Random Forest + seasonal naive blend
+2025-01-30,S003,Jaipur City,P010,Potato Chips 150g,Snacks,Crunchy,50.57,Random Forest + seasonal naive blend
+2025-01-01,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,14.16,Random Forest + seasonal naive blend
+2025-01-02,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,14.27,Random Forest + seasonal naive blend
+2025-01-03,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,13.55,Random Forest + seasonal naive blend
+2025-01-04,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,17.92,Random Forest + seasonal naive blend
+2025-01-05,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,17.7,Random Forest + seasonal naive blend
+2025-01-06,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,14.38,Random Forest + seasonal naive blend
+2025-01-07,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,14.31,Random Forest + seasonal naive blend
+2025-01-08,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,13.76,Random Forest + seasonal naive blend
+2025-01-09,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,14.01,Random Forest + seasonal naive blend
+2025-01-10,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,13.22,Random Forest + seasonal naive blend
+2025-01-11,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,17.6,Random Forest + seasonal naive blend
+2025-01-12,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,17.19,Random Forest + seasonal naive blend
+2025-01-13,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,14.17,Random Forest + seasonal naive blend
+2025-01-14,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,14.15,Random Forest + seasonal naive blend
+2025-01-15,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,13.42,Random Forest + seasonal naive blend
+2025-01-16,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,13.59,Random Forest + seasonal naive blend
+2025-01-17,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,13.07,Random Forest + seasonal naive blend
+2025-01-18,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,17.43,Random Forest + seasonal naive blend
+2025-01-19,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,17.21,Random Forest + seasonal naive blend
+2025-01-20,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,13.84,Random Forest + seasonal naive blend
+2025-01-21,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,13.85,Random Forest + seasonal naive blend
+2025-01-22,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,13.31,Random Forest + seasonal naive blend
+2025-01-23,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,13.46,Random Forest + seasonal naive blend
+2025-01-24,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,12.98,Random Forest + seasonal naive blend
+2025-01-25,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,17.53,Random Forest + seasonal naive blend
+2025-01-26,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,17.32,Random Forest + seasonal naive blend
+2025-01-27,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,13.65,Random Forest + seasonal naive blend
+2025-01-28,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,13.63,Random Forest + seasonal naive blend
+2025-01-29,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,13.16,Random Forest + seasonal naive blend
+2025-01-30,S003,Jaipur City,P011,Instant Coffee 200g,Beverages,CafePeak,13.3,Random Forest + seasonal naive blend
+2025-01-01,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,11.73,Random Forest + seasonal naive blend
+2025-01-02,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.02,Random Forest + seasonal naive blend
+2025-01-03,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,11.53,Random Forest + seasonal naive blend
+2025-01-04,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,14.04,Random Forest + seasonal naive blend
+2025-01-05,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.28,Random Forest + seasonal naive blend
+2025-01-06,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.12,Random Forest + seasonal naive blend
+2025-01-07,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.26,Random Forest + seasonal naive blend
+2025-01-08,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,11.75,Random Forest + seasonal naive blend
+2025-01-09,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.03,Random Forest + seasonal naive blend
+2025-01-10,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,11.59,Random Forest + seasonal naive blend
+2025-01-11,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.65,Random Forest + seasonal naive blend
+2025-01-12,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.59,Random Forest + seasonal naive blend
+2025-01-13,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.14,Random Forest + seasonal naive blend
+2025-01-14,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.23,Random Forest + seasonal naive blend
+2025-01-15,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,11.89,Random Forest + seasonal naive blend
+2025-01-16,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.09,Random Forest + seasonal naive blend
+2025-01-17,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,11.69,Random Forest + seasonal naive blend
+2025-01-18,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,14.11,Random Forest + seasonal naive blend
+2025-01-19,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.3,Random Forest + seasonal naive blend
+2025-01-20,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.16,Random Forest + seasonal naive blend
+2025-01-21,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.29,Random Forest + seasonal naive blend
+2025-01-22,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,11.83,Random Forest + seasonal naive blend
+2025-01-23,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.14,Random Forest + seasonal naive blend
+2025-01-24,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,11.68,Random Forest + seasonal naive blend
+2025-01-25,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.74,Random Forest + seasonal naive blend
+2025-01-26,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,13.59,Random Forest + seasonal naive blend
+2025-01-27,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.16,Random Forest + seasonal naive blend
+2025-01-28,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.27,Random Forest + seasonal naive blend
+2025-01-29,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,11.84,Random Forest + seasonal naive blend
+2025-01-30,S003,Jaipur City,P012,Green Tea 100 Bags,Beverages,HerbalLeaf,12.14,Random Forest + seasonal naive blend

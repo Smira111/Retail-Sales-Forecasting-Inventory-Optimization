@@ -1,0 +1,37 @@
+store_id,item_id,product_name,category,zero_demand_share,demand_type
+S001,P001,Basmati Rice 5kg,Grocery,0.0,Regular
+S001,P002,Sunflower Oil 1L,Grocery,0.0,Regular
+S001,P003,Whole Wheat Atta 10kg,Grocery,0.0,Regular
+S001,P004,Milk 1L,Dairy,0.0,Regular
+S001,P005,Curd 500g,Dairy,0.0,Regular
+S001,P006,Shampoo 650ml,Personal Care,0.0,Regular
+S001,P007,Toothpaste 200g,Personal Care,0.0,Regular
+S001,P008,Laundry Detergent 2kg,Home Care,0.0,Regular
+S001,P009,Dark Chocolate 100g,Snacks,0.0,Regular
+S001,P010,Potato Chips 150g,Snacks,0.0,Regular
+S001,P011,Instant Coffee 200g,Beverages,0.0,Regular
+S001,P012,Green Tea 100 Bags,Beverages,0.0,Regular
+S002,P001,Basmati Rice 5kg,Grocery,0.0,Regular
+S002,P002,Sunflower Oil 1L,Grocery,0.0,Regular
+S002,P003,Whole Wheat Atta 10kg,Grocery,0.0,Regular
+S002,P004,Milk 1L,Dairy,0.0,Regular
+S002,P005,Curd 500g,Dairy,0.0,Regular
+S002,P006,Shampoo 650ml,Personal Care,0.0,Regular
+S002,P007,Toothpaste 200g,Personal Care,0.0,Regular
+S002,P008,Laundry Detergent 2kg,Home Care,0.0,Regular
+S002,P009,Dark Chocolate 100g,Snacks,0.0,Regular
+S002,P010,Potato Chips 150g,Snacks,0.0,Regular
+S002,P011,Instant Coffee 200g,Beverages,0.0,Regular
+S002,P012,Green Tea 100 Bags,Beverages,0.0,Regular
+S003,P001,Basmati Rice 5kg,Grocery,0.0,Regular
+S003,P002,Sunflower Oil 1L,Grocery,0.0,Regular
+S003,P003,Whole Wheat Atta 10kg,Grocery,0.0,Regular
+S003,P004,Milk 1L,Dairy,0.0,Regular
+S003,P005,Curd 500g,Dairy,0.0,Regular
+S003,P006,Shampoo 650ml,Personal Care,0.0,Regular
+S003,P007,Toothpaste 200g,Personal Care,0.0,Regular
+S003,P008,Laundry Detergent 2kg,Home Care,0.0,Regular
+S003,P009,Dark Chocolate 100g,Snacks,0.0,Regular
+S003,P010,Potato Chips 150g,Snacks,0.0,Regular
+S003,P011,Instant Coffee 200g,Beverages,0.0,Regular
+S003,P012,Green Tea 100 Bags,Beverages,0.0,Regular

@@ -1,0 +1,8 @@
+metric,value
+Total historical sales units,1174725.0
+Forecast horizon days,30.0
+Forecasted next-period units,50598.09
+Items requiring reorder,1.0
+Model MAE,6.62
+Model RMSE,10.29
+Model R2 score,0.902

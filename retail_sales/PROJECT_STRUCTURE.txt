@@ -1,0 +1,47 @@
+Retail-Sales-Forecasting-Inventory-Optimization/
+- .gitignore
+- .streamlit/
+  - config.toml
+- README.md
+- app.py
+- data/
+  - processed/
+    - retail_sales_cleaned.csv
+    - retail_sales_features.csv
+  - raw/
+    - retail_sales_simulated.csv
+- docs/
+  - GITHUB_PROOF_PLAN.md
+  - INTERVIEW_GUIDE.md
+  - TROUBLESHOOTING.md
+- images/
+  - 01_sales_trend.png
+  - 02_category_sales.png
+  - 03_actual_vs_predicted.png
+  - 04_forecast_example.png
+- main.py
+- models/
+  - random_forest_forecaster.joblib
+- notebooks/
+  - 01_project_walkthrough.md
+- outputs/
+  - actual_vs_predicted.csv
+  - business_summary.csv
+  - data_quality_report.csv
+  - forecast_30_days.csv
+  - inventory_recommendations.csv
+  - model_metrics.csv
+  - zero_demand_summary.csv
+- pyproject.toml
+- reports/
+  - project_summary.md
+- requirements.txt
+- src/
+  - config.py
+  - data_simulation.py
+  - features.py
+  - inventory.py
+  - modeling.py
+  - preprocessing.py
+  - visualization.py
+- uv.lock
